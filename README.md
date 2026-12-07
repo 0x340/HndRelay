@@ -4,7 +4,7 @@ The point of this is to find an existing handle to a specific process and then a
 
 The reason you would do this is because with that you never make a direct request on the target itself, so you avoid OpenProcess and the chain between your process and the target is one hop longer
 
-Also the handle that is copied currently has those flags 
+Also the handle that is copied currently has those flags ->
 ```
 PROCESS_QUERY_INFORMATION | PROCESS_VM_READ | PROCESS_VM_WRITE | PROCESS_VM_OPERATION
 ```
