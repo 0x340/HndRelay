@@ -12,14 +12,14 @@ you can ofc change them but if it doesn't find a handle with the flags it will j
 
 > *Also because of modern ACs mostly being kernel nowadays it's not really usable against any of them since even duplications of handles can be seen with for example `ObRegisterCallbacks`*
 
-## Requirements
+**Requirements**
 
 - Windows 10 x64
 - MSVC
 - C++20
 - Administrator
 
-## Example
+### Example
 
 ```cpp
 #include "handle.hpp"
