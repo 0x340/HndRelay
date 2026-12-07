@@ -4,8 +4,10 @@ The point of this is to find an existing handle to a specific process and then a
 
 The reason you would do this is because with that you never make a direct request on the target itself, so you avoid OpenProcess and the chain between your process and the target is one hop longer
 
-Also the handle that is copied currently has those flags
-`PROCESS_QUERY_INFORMATION | PROCESS_VM_READ | PROCESS_VM_WRITE | PROCESS_VM_OPERATION`
+Also the handle that is copied currently has those flags 
+```
+PROCESS_QUERY_INFORMATION | PROCESS_VM_READ | PROCESS_VM_WRITE | PROCESS_VM_OPERATION
+```
 you can ofc change them but if it doesn't find a handle with the flags it will just return a nullptr
 
 > *Also because of modern ACs mostly being kernel nowadays it's not really usable against any of them since even duplications of handles can be seen with for example `ObRegisterCallbacks`*
