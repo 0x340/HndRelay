@@ -2,7 +2,7 @@
 
 The point of this is to find an existing handle to a specific process and then abuse it to your advantage by duplicating it into your own process, with that you can then use simple user mode IO like in this repository -> [MemIO](https://github.com/0x340/MemIO)
 
-The reason you would do this is because with that you never make a direct request on the target itself, so you avoid OpenProcess and the chain between your process and the target is one hop longer
+The reason you would do this is because with that you never make a direct request on the target itself, so you avoid OpenProcess and the chain between your process and the target is longer
 
 Also the handle that is copied currently has those flags ->
 ```
