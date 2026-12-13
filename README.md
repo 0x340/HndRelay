@@ -38,4 +38,4 @@ i32 main( )
     return { 0 };
 }
 ```
-* I would appreciate  a star *
+*I would appreciate  a star*
